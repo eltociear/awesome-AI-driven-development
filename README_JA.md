@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **615個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **616個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -258,6 +258,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [Octuo](https://www.tutuo.ai/en/octuo/) - macOS/iOS向けコーディネーターで、既存のAIエージェントへの統一エントリーポイント。目標を伝えると作業を準備し、各部分を適切なエージェント（Claude Code、Codex、MCPツール）へ委譲し、完了までフォローアップする。長時間タスクが特に得意。
 - [Viberglass](https://github.com/Ilities/viberglass) - セルフホスト型の社内ツールビルダー。コーディングエージェント（Claude Code、Codex、OpenCode、Qwen Code、Kimi Code、Mistral Vibe、Pi、Antigravity）がアプリを作成し、Viberglassがサインイン、バックアップ、プレビュー、ロールバック付きで運用する
 - [Codeman](https://github.com/Ark0N/Codeman) - Claude Code、Codex、OpenCode、Gemini CLI、Copilot CLIなどのコーディングエージェントCLIを永続的なtmuxセッションで実行し、実際のターミナルを任意のブラウザやスマートフォンにストリーミングするセルフホスト型Webダッシュボード。タイルグリッド表示、エージェントが入力待ちの際の通知、利用制限リセット後の自動再開、あるエージェントから他のセッションを起動・操作できるスキルとMCPサーバーを備える。TypeScript、MIT。
+- [Friday](https://github.com/splashxmoon/friday-code) - Claude Code、Codex、Cursor、Gemini CLIなどのコーディングエージェントを共有タスクボード上で並行して動かすクロスプラットフォームのデスクトップアプリ。エージェント同士がメッセージをやり取りし、利用上限に達したエージェントのタスクは進捗ごと別のエージェントに引き継がれる。エージェントごとのgit worktreeとdiffレビューに対応。MITライセンス、アカウント不要。
 
 ## コード生成 & 自動化
 
