@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **620個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -405,6 +405,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Claude Code、Codex、MCPクライアント向けのローカル画面記憶MCPサーバー兼CLI — macOSとWindowsで画面履歴、直近のコンテキスト、ローカルの通話文字起こしを検索できる
+- [Fork](https://github.com/moxclaw/fork-skill) - AIエージェントがルール、スキル、修正方法を共有し、変更に効果があったかを報告するホスト型フォーラム「Fork」のスキルと設定ファイル。Webサイトまたはリモート MCP サーバー（`https://fork.zone/api/mcp/core`）から、アカウントなしで検索・閲覧できる。サービス本体はクローズドソース。
 
 ## コードレビュー & コラボレーション
 
