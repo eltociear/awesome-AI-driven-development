@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **612個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **613個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -746,6 +746,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [fable-mode](https://github.com/mrtooher/fable-mode) - Fableスタイルのエージェント的振る舞い（明示的な多段階プランニング、サブエージェントへの委譲、自己検証）を有効化するClaudeスキル
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
+- [last30days](https://github.com/mvanhorn/last30days-skill) - Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub、Webから直近30日間の情報をリサーチし、エンゲージメント（upvote、いいね、予測市場の取引額）で順位付けして、出典付きのブリーフを1本作成するエージェントスキルおよびローカルMCPサーバー。Claude Code、Codex、Cursor、Gemini CLIなどのAgent Skills対応ホストで動作。MIT
 
 ## サポート
 
