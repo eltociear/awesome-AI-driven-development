@@ -1,10 +1,14 @@
+[AI駆動開発サミット開催決定！オンライン配信もあります！](https://aid.connpass.com/event/411003/)
+
+---
+
 
 ![Logo](/logo.png)
 # 🤖 Awesome AI-Driven Development
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **610個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **614個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -114,6 +118,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) - ローカルファーストのCLI兼TUIコーディングエージェント。llama.cppのフォークを通じてオープンウェイトモデルをすべて自分のマシン上で実行し、アカウントもAPIキーも不要。56個の組み込みツール（ブラウザ、ファイルシステム、git、メモリ、ビジョン）、MCP対応、5層のローカルメモリシステムを備える。macOS、Linux、Windowsに対応。
 - [OB-1](https://github.com/Overbrilliant/ob-1) - アカウント・APIキー・クレジットカードなしで動作するターミナルコーディングエージェント。CLIプロセス内に組み込まれたルーターが、署名済みの無料モデルカタログを使ってキー不要の無料プロバイダー経由で最初のメッセージに応答し、自分のキー（OpenRouter、OpenAI、Gemini、Groq）やローカルランタイム（Ollama、LM Studio、llama.cpp、vLLM、OpenAI互換エンドポイント）へフェイルオーバーする。SQLiteによる永続的なプロジェクトメモリ（検査可能なファクト/関係グラフ）、リポジトリマップ、MCP、OSサンドボックス（Seatbelt/bubblewrap）に対応。キー不要ティアはモデル品質が一定せず制限も共有されるブートストラップ用の経路。Apache-2.0、npm `@overbrilliant/ob1`。
 - [Borg](https://github.com/adelphidata/borg) - Rust製のセキュリティ重視パーソナルAIアシスタント兼コーディングエージェント。ターミナルUI、読み取り専用のPlanモード、チェック通過まで続くゴールループ、git worktree、長期記憶、自己修復デーモンを備える
+- [Mel](https://openmel.dev) - Mac、Windows、Linux、VS Codeで動作するマルチエージェント・マルチモデル対応のエージェント型ターミナル。コマンド実行やファイル編集の承認を柔軟に設定可能
 
 ## IDE拡張機能
 
@@ -204,6 +209,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [GitAGU (Git Agent Unblock)](https://github.com/microsoft/gitagu) - 開発ワークフローにAIエージェントを発見、設定、統合するための一元プラットフォーム。ソフトウェア開発ライフサイクル全体にわたるAI導入を簡素化
 - [Floki](https://github.com/FinnaAI/floki) - 複数のAIコーディングエージェントを並行して使用する新しいパラダイムを創造し、AI搭載アシスタンスでより良いソフトウェアをより速く構築
 - [Omnara](https://github.com/omnara-ai/omnara) - エージェントが何をしているかをリアルタイムで可視化し、Webとモバイルの単一ダッシュボードから質問に即座に応答
+- [Alook](https://github.com/alookai/alook) - 人とローカルのコーディングエージェントが共有ルームで協働するための、オープンソースでローカルファーストなグループチャット。
 - [Giselle](https://github.com/giselles-ai/giselle) - AI駆動ソリューションを簡単に作成できるエージェント型ワークフロービルダー
 - [hcom](https://github.com/aannoo/hcom) - AIエージェントがターミナル間でメッセージ、監視、生成し合えるようにする。Claude Code、Gemini CLI、Codex、OpenCode対応。
 - [development-workforce](https://github.com/Grusinator/development-workforce) - AIエージェントを既存のソフトウェア開発セットアップに統合する実験
@@ -249,6 +255,8 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [agent-manager](https://github.com/YoanWai/agent-manager) - Claude Code、Codex、OpenCode、Gemini CLIなどのコーディングエージェントCLIを永続tmuxセッションで並べて実行するターミナルUI。ライブステータス表示、差分レビュー、あるエージェントが別セッションを起動・メッセージ送信・完了待機できる内蔵MCPサーバーを備える。GoとBubble Teaで構築、Apache-2.0。
 - [OpenBitFun](https://github.com/GCWing/OpenBitFun) - Rust製のAgent Runtimeを備えたオープンソースのデスクトップ向けエージェントワークスペース。4つのAgent Harnessモード（Minimal、Standard、Ultimate、Creative）、マルチエージェントセッション、SSHによるリモートワークスペース、スマートフォンからのリモート操作、MCP、Skills、Hooksに対応。コアコードはMITライセンス。
 - [pando](https://github.com/xseman/pando) - Claude Code、Codex、Gemini CLI、OpenCode、任意のシェルを並べて実行するターミナルワークスペース。各セッションは専用のGit worktreeで動作し、デーモンがTUIを閉じてもエージェントを動かし続け、再起動後は会話を再開する。TUI内でdiffをレビューしてコミットでき、ブロッキング待機を備えたCLIでスクリプトや他のエージェントからセッションを操作できる。GoとBubble Teaで構築、Apache-2.0。
+- [Viberglass](https://github.com/Ilities/viberglass) - セルフホスト型の社内ツールビルダー。コーディングエージェント（Claude Code、Codex、OpenCode、Qwen Code、Kimi Code、Mistral Vibe、Pi、Antigravity）がアプリを作成し、Viberglassがサインイン、バックアップ、プレビュー、ロールバック付きで運用する
+- [Codeman](https://github.com/Ark0N/Codeman) - Claude Code、Codex、OpenCode、Gemini CLI、Copilot CLIなどのコーディングエージェントCLIを永続的なtmuxセッションで実行し、実際のターミナルを任意のブラウザやスマートフォンにストリーミングするセルフホスト型Webダッシュボード。タイルグリッド表示、エージェントが入力待ちの際の通知、利用制限リセット後の自動再開、あるエージェントから他のセッションを起動・操作できるスキルとMCPサーバーを備える。TypeScript、MIT。
 
 ## コード生成 & 自動化
 

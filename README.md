@@ -1,6 +1,6 @@
-<!-- [AI-Driven Development Summit is coming soon! Online streaming will also be available!](https://aid.connpass.com/event/411003/)
+[AI-Driven Development Summit is coming soon! Online streaming will also be available!](https://aid.connpass.com/event/411003/)
 
---- -->
+---
 
 
 ![Logo](/logo.png)
@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **610 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **614 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -118,6 +118,7 @@ AI coding assistants and agents that work directly in your terminal or command l
 - [Atomic Agent](https://github.com/AtomicBot-ai/atomic-agent) - Local-first CLI and TUI coding agent that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required. Ships 56 built-in tools (browser, filesystem, git, memory, vision), MCP support, and a five-layer local memory system. Runs on macOS, Linux, and Windows.
 - [OB-1](https://github.com/Overbrilliant/ob-1) - Terminal coding agent that runs with no account, no API key and no card: an embedded router inside the CLI process answers the first message through keyless free providers using a signed bundled free-model catalog, with failover to your own keys (OpenRouter, OpenAI, Gemini, Groq) or local runtimes (Ollama, LM Studio, llama.cpp, vLLM, any OpenAI-compatible endpoint). Persistent SQLite project memory with an inspectable fact/relationship graph, repo map, MCP, and OS sandboxing (Seatbelt/bubblewrap). The keyless tier is a bootstrap path with variable model quality and shared limits. Apache-2.0, npm `@overbrilliant/ob1`.
 - [Borg](https://github.com/adelphidata/borg) - Security-first personal AI assistant and coding agent in Rust with a terminal UI, read-only Plan mode, goal loops gated on your checks, git worktrees, long-term memory, and a self-healing daemon
+- [Mel](https://openmel.dev) - Multi-agent, multi-model agentic terminal for Mac, Windows, Linux and VS Code, with configurable approvals for commands and file edits
 
 ## IDE Extensions
 
@@ -202,6 +203,7 @@ Frameworks and tools for orchestrating and managing multiple AI agents in develo
 - [GitAGU (Git Agent Unblock)](https://github.com/microsoft/gitagu) - A centralized platform for discovering, configuring, and integrating AI agents into your development workflow. Simplifies AI adoption across the entire Software Development Life Cycle
 - [Floki](https://github.com/FinnaAI/floki) - Floki creates a new paradigm for working with multiple AI coding agents in parallel, letting you build better software, faster with AI-powered assistance.
 - [Omnara](https://github.com/omnara-ai/omnara) - Get real-time visibility into what your agents are doing, and respond to their questions instantly from a single dashboard on web and mobile.
+- [Alook](https://github.com/alookai/alook) - Open-source, local-first group chat where people and local coding agents collaborate in shared rooms.
 - [nous](https://github.com/TrafficGuard/nous) - The open-source TypeScript platform for autonomous AI agents and LLM based workflows
 - [crewai-factory-crew](https://github.com/opahopa/crewai-factory-crew) - Generate fully functional crews based on the crew's purpose and desired output data
 - [Symphony v0.2](https://github.com/sincover/Symphony) - A sophisticated multi-agent software development framework designed to orchestrate AI agents in a structured, efficient workflow
@@ -253,6 +255,8 @@ Frameworks and tools for orchestrating and managing multiple AI agents in develo
 - [agent-manager](https://github.com/YoanWai/agent-manager) - Terminal UI that runs Claude Code, Codex, OpenCode, Gemini CLI, and other coding-agent CLIs side by side in persistent tmux sessions, with live status, diff review, and a built-in MCP server that lets one agent spawn, message, and wait on another session. Built with Go + Bubble Tea, Apache-2.0.
 - [OpenBitFun](https://github.com/GCWing/OpenBitFun) - Open-source desktop agent workspace with a Rust agent runtime. Four Agent Harness modes (Minimal, Standard, Ultimate, Creative), multi-agent sessions, remote workspaces over SSH, remote control from a phone, MCP, Skills, and Hooks. Core code is MIT.
 - [pando](https://github.com/xseman/pando) - Terminal workspace that runs Claude Code, Codex, Gemini CLI, OpenCode or any shell side by side, each session in its own Git worktree. A daemon keeps agents running when the TUI closes and resumes their conversations after a restart; diffs are reviewed and committed in the TUI, and a CLI with blocking waits lets scripts or other agents drive sessions. Built with Go + Bubble Tea, Apache-2.0.
+- [Viberglass](https://github.com/Ilities/viberglass) - Self-hosted internal tool builder where coding agents (Claude Code, Codex, OpenCode, Qwen Code, Kimi Code, Mistral Vibe, Pi, Antigravity) write the apps and Viberglass runs them with sign-in, backups, previews and rollback
+- [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted web dashboard that runs Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and other coding-agent CLIs in persistent tmux sessions and streams the real terminals to any browser or phone, with a tile grid, alerts when an agent needs input, automatic resume after usage limits, and a skill and MCP server that let one agent start and steer other sessions. TypeScript, MIT.
 
 ## Code Generation & Automation
 
