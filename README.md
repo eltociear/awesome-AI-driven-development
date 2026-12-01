@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **615 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **617 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -286,6 +286,7 @@ Tools for generating code, automating development tasks, and creating project te
 - [Shadow Code](https://github.com/adifyr/shadow-code) - an AI coding technique that involves transforming human-written pseudocode to clean, accurate & production-ready code in the target language. (At least, that's what I've told the AI to do in the system prompt.)
 - [InsForge](https://github.com/InsForge/InsForge) - A backend development platform built for AI coding agents and AI code editors.
 - [AI Agent Automations](https://github.com/ChmaraX/ai-agent-automations) - Curated automation prompt library for Codex, Claude Code, Cursor, and OpenCode workflows across code maintenance, CI, security, research, and operations.
+- [Open SaaS](https://github.com/wasp-lang/open-saas) - Free, open-source SaaS starter template built on Wasp (React, Node.js, Prisma) with auth, payments, admin dashboard, email, background jobs and file uploads, plus AGENTS.md, skills and a Claude Code plugin for AI-assisted development
 
 ## Testing & Security
 
@@ -717,6 +718,7 @@ Frameworks, libraries, and configurations for building and enhancing AI coding a
 - [OpenMythos](https://github.com/kyegomez/OpenMythos) - A theoretical reconstruction of the Claude Mythos architecture, built from first principles using the available research literature.
 - [vibecodex](https://github.com/yerdaulet-damir/vibecodex) - Production architecture bible for AI-driven development: 54 principles for FastAPI, Next.js 15 & Go 1.22+, with CLAUDE.md, Claude Code skills, and cursor rules.
 - [agent-cost-guardrails](https://github.com/sapph1re/agent-cost-guardrails) - Budget limits and cost guardrails for AI agent frameworks. Framework-native hooks with hard-limit enforcement and circuit breakers for CrewAI, AutoGen, and LangGraph.
+- [Wasp](https://github.com/wasp-lang/wasp) - Batteries-included full-stack framework for React, Node.js and Prisma: auth, routes, operations, jobs and email are declared in a spec file and the boilerplate is generated, leaving AI coding agents less code to write and a clear structure to follow. Ships official agent plugins (skills) for Claude Code, Cursor, Codex and other agents, plus an llms.txt built from the docs
 
 ## Skills
 

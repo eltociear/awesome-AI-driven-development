@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **615個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **617個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -287,6 +287,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [Shadow Code](https://github.com/adifyr/shadow-code) - 人間が書いた擬似コードをターゲット言語のクリーンで正確な本番対応コードに変換するAIコーディング技術（少なくとも、それがシステムプロンプトでAIに指示した内容）
 - [InsForge](https://github.com/InsForge/InsForge) - AIコーディングエージェントとAIコードエディタ向けに構築されたバックエンド開発プラットフォーム
 - [AI Agent Automations](https://github.com/ChmaraX/ai-agent-automations) - コード保守、CI、セキュリティ、調査、運用にまたがるCodex、Claude Code、Cursor、OpenCode向けワークフロー用の厳選された自動化プロンプト集
+- [Open SaaS](https://github.com/wasp-lang/open-saas) - Wasp（React、Node.js、Prisma）で構築された無料のオープンソースSaaSスターターテンプレート。認証、決済、管理ダッシュボード、メール、バックグラウンドジョブ、ファイルアップロードに加え、AI支援開発向けのAGENTS.md、スキル、Claude Codeプラグインを備える
 
 ## テスト & セキュリティ
 
@@ -718,6 +719,7 @@ AIコーディングアシスタントを構築・強化するためのフレー
 - [OpenMythos](https://github.com/kyegomez/OpenMythos) - Claude Mythosアーキテクチャの理論的再構築。利用可能な研究文献を基に第一原理から構築
 - [vibecodex](https://github.com/yerdaulet-damir/vibecodex) - AI駆動開発のための本番アーキテクチャバイブル。FastAPI、Next.js 15、Go 1.22+向けの54の原則をCLAUDE.md、Claude Codeスキル、cursorルールとともに提供
 - [agent-cost-guardrails](https://github.com/sapph1re/agent-cost-guardrails) - AIエージェントフレームワーク向けの予算制限・コストガードレール。CrewAI、AutoGen、LangGraphに対応したフレームワークネイティブフックとサーキットブレーカーを提供。
+- [Wasp](https://github.com/wasp-lang/wasp) - React・Node.js・Prisma向けのバッテリー同梱型フルスタックフレームワーク。認証、ルート、オペレーション、ジョブ、メールを仕様ファイルで宣言するとボイラープレートが生成されるため、AIコーディングエージェントが書くコードが減り、明確な構造に沿って開発できる。Claude Code、Cursor、Codexなど向けの公式エージェントプラグイン（スキル）と、ドキュメントから生成されるllms.txtを提供
 
 ## スキル
 
