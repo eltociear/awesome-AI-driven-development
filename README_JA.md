@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **615個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **617個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -403,6 +403,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [Scalekit](https://scalekit.com/) - 委任OAuth、セキュアトークンボールト、3000以上のコネクタを備えたAIエージェント向けの認証・ツール呼び出しインフラ
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
+- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Firecrawl公式のMCPサーバー。AIコーディングエージェントからWeb検索、ページのMarkdown化、サイトのクロールができ、[Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer?utm_source=awesome-ai-driven-development&utm_medium=integration)経由でパッケージレジストリやCVE検索などの開発者向けデータツールも使える
 
 ## コードレビュー & コラボレーション
 
@@ -749,6 +750,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [fable-mode](https://github.com/mrtooher/fable-mode) - Fableスタイルのエージェント的振る舞い（明示的な多段階プランニング、サブエージェントへの委譲、自己検証）を有効化するClaudeスキル
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
+- [Firecrawl Skills](https://github.com/firecrawl/skills) - Claude Code、Cursor、Codex向けのエージェントスキル集。FirecrawlでWebの検索、スクレイピング、クロールを行う方法をエージェントに教える。[Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=awesome-ai-driven-development&utm_medium=integration)から構造化データを取得するfirecrawl-alexandriaスキルも含む
 
 ## サポート
 
