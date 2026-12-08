@@ -576,6 +576,7 @@ Tools for analyzing, searching, and understanding codebases.
 - [skillreaper](https://github.com/thousandflowers/skillreaper) - A 100% local CLI that scans your AI coding agent's session transcripts (Claude Code, Codex, etc.) to find skills, MCP servers, and agents that load into context but never fire, quantifies the wasted tokens/cost, and prunes the dead weight reversibly. Single Go binary, zero telemetry.
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - AST/tree-sitter code search engine and MCP server that indexes a codebase and returns compact, relevant snippets to reduce coding-agent context usage
 - [Pheebs](https://github.com/Eversynced/pheebs) - Open-source, local-first telemetry for Claude Code by Eversynced. Records how sessions are structured (tool use, subagents, context compaction, test runs, commits) through hooks, without capturing code or prompt text, and prints an insights report in the terminal
+- [SpecStream](https://specstream.ai) - Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 ## Domain-Specific Tools
 
