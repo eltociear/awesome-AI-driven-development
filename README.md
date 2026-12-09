@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **615 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **616 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -58,6 +58,7 @@ Full-featured AI-powered code editors and integrated development environments.
 - [Windsurf Editor](https://windsurf.com/editor) - The first agentic IDE, and then some. The Windsurf Editor is where the work of developers and AI truly flow together, allowing for a coding experience that feels like literal magic.
 - [RapidNative](https://rapidnative.com/) - AI-native mobile app builder that turns ideas, sketches, or screenshots into working React Native and Expo apps. Generates production-ready code you can view, edit, and extend, with real-time team collaboration.
 - [Vibeminter](https://vibeminter.com/) - AI app builder that builds a native iPhone app from a chat in the browser. You can browse, search and edit the generated Swift files and download the project as a zip.
+- [AGENTCode IDE](https://agentcode.win) - AGENTCode is an agent-friendly desktop IDE built for open-source agents and for ChatGPT, Claude, Gemini, DeepSeek and Mistral. Runs coding agents on local open-source models through Ollama or LM Studio, each in its own git worktree.
 
 ## Terminal & CLI Agents
 
