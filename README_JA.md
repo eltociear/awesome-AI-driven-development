@@ -258,6 +258,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [Octuo](https://www.tutuo.ai/en/octuo/) - macOS/iOS向けコーディネーターで、既存のAIエージェントへの統一エントリーポイント。目標を伝えると作業を準備し、各部分を適切なエージェント（Claude Code、Codex、MCPツール）へ委譲し、完了までフォローアップする。長時間タスクが特に得意。
 - [Viberglass](https://github.com/Ilities/viberglass) - セルフホスト型の社内ツールビルダー。コーディングエージェント（Claude Code、Codex、OpenCode、Qwen Code、Kimi Code、Mistral Vibe、Pi、Antigravity）がアプリを作成し、Viberglassがサインイン、バックアップ、プレビュー、ロールバック付きで運用する
 - [Codeman](https://github.com/Ark0N/Codeman) - Claude Code、Codex、OpenCode、Gemini CLI、Copilot CLIなどのコーディングエージェントCLIを永続的なtmuxセッションで実行し、実際のターミナルを任意のブラウザやスマートフォンにストリーミングするセルフホスト型Webダッシュボード。タイルグリッド表示、エージェントが入力待ちの際の通知、利用制限リセット後の自動再開、あるエージェントから他のセッションを起動・操作できるスキルとMCPサーバーを備える。TypeScript、MIT。
+- [As-Agreed](https://github.com/as-agreed/as-agreed) - 実行前に人が確認した条件（上限、期日、禁止事項）に照らして、エージェント間の各ハンドオフをチェックし、条件ごとにレシート（守られた、変更された、未確認）を残す。Claude CodeプラグインとPythonライブラリ。
 
 ## コード生成 & 自動化
 
