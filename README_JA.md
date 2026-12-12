@@ -227,7 +227,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [aistack](https://github.com/blackms/aistack) - 敵対的検証、永続メモリ、リアルタイムWebダッシュボードを備えた本番環境対応エージェントオーケストレーション
 - [OpenCode Orchestrator](https://github.com/agnusdei1207/opencode-orchestrator) - 高品質ソフトウェアエンジニアリングのための本番環境対応マルチエージェントオーケストレーションエンジン
 - [Cline ACP](https://github.com/Tonksthebear/cline-acp) - Clineを利用したACP（Agent Client Protocol）互換コーディングエージェント
-- [Taskade](https://github.com/taskade/mcp) - 自然言語を使用してカスタムAIエージェント、ワークフロー、アプリを構築するAI駆動開発プラットフォーム。マルチモデルAI（GPT、Claude、Gemini）、22以上の組み込みツール、MCPサーバーサポート
+- [Taskade](https://github.com/taskade/mcp) - 自然言語でカスタムAIエージェント、オートメーション、アプリを構築するAIワークスペース。ホスト型MCPサーバーは全プランで利用可能。Proプラン以上ではOpenAI、Anthropic、Googleの自分のAPIキーを利用可能
 - [Switchboard](https://github.com/TentacleOpera/switchboard) - OpenCodeなどのAPIフレームワークに代わるサブスクリプションベースの選択肢。AIサブスクリプション、ローカルLLM、CLIエージェントをAPIキー不要で単一チームに統合
 - [Slate V1](https://randomlabs.ai/) - スウォーム向けに構築された汎用ソフトウェアエージェント
 - [Blackbox Code](https://github.com/blackboxaicode/cli) - マルチエージェントをローカルで実行し、最適なタスク実装を選択するジャッジ機能を備えたBLACKBOX CLI
