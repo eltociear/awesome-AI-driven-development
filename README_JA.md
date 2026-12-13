@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **615個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **616個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -577,6 +577,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [skillreaper](https://github.com/thousandflowers/skillreaper) - AIコーディングエージェントのセッション記録（Claude Code、Codexなど）を解析し、コンテキストに読み込まれるものの一度も発火しないスキル・MCPサーバー・エージェントを検出する100%ローカルのCLI。無駄になったトークン/コストを定量化し、不要なものを可逆的に削除できる。単一のGoバイナリで、テレメトリは一切なし
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - コードベースをインデックス化し、コンパクトで関連性の高いスニペットを返してコーディングエージェントのコンテキスト使用量を削減するAST/tree-sitterコード検索エンジン兼MCPサーバー
 - [Pheebs](https://github.com/Eversynced/pheebs) - Eversynced製のClaude Code向けオープンソース・ローカルファーストなテレメトリ。フック経由でセッションの構造（ツール使用、サブエージェント、コンテキスト圧縮、テスト実行、コミット）を記録し、コードやプロンプト本文は収集しない。インサイトレポートをターミナルに表示
+- [Crawler](https://gitlab.com/YKupriyanov/Crawler) - AIエージェントのコード参照を1回の呼び出しで返す読み取り専用のMCPサーバー兼CLI。行番号付きのクラス・関数のフォルダーマップ、メソッド本体とすべての呼び出し箇所、または指定した行範囲を返す。Apple Silicon搭載macOS向けのネイティブC++製、GPLv3
 
 ## ドメイン固有ツール
 
