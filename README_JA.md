@@ -195,6 +195,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [AutoAgents](https://github.com/Link-AGI/AutoAgents) - 複雑なタスクに対して協調エンティティを形成するためのGPT向け異なる役割を生成
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - AutoGenとCrewAIなどを組み合わせたマルチエージェントLLMシステムの構築・管理向けローコードソリューション
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) - Claude Code、Aider、Codex、OpenCode、Ampなど複数のAIターミナルエージェントを管理
+- [AgentBox](https://github.com/madarco/agentbox) - Claude Code、Codex などのエージェントを、あなたのスキル・メモリ・サブスクリプションを持つ隔離されたボックスで並列実行。Mac 上でもクラウドでも動作。
 - [vsync](https://github.com/nicepkg/vsync) - Claude Code、Cursor、OpenCode、Codex間でスキル、MCPサーバー、エージェント、コマンドを自動フォーマット変換で同期
 - [Wasla](https://github.com/The-Untitled-Org/wasla) - Claude Code、Gemini CLI、Codex、OpenCode/OpenClaw、GitHub Copilotワークフロー間でエージェント、MCP設定、スキル、コマンドなどを同期するTypeScript CLI
 - [Claude-Flow v2.0.0 Alpha](https://github.com/ruvnet/claude-flow) - エンタープライズグレードアーキテクチャ、高度スウォーム知能、Claude Codeシームレス統合でゼロから構築
