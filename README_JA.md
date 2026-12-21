@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **616個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -404,6 +404,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [Scalekit](https://scalekit.com/) - 委任OAuth、セキュアトークンボールト、3000以上のコネクタを備えたAIエージェント向けの認証・ツール呼び出しインフラ
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Claude Code、Codex、MCPクライアント向けのローカル画面記憶MCPサーバー兼CLI — macOSとWindowsで画面履歴、直近のコンテキスト、ローカルの通話文字起こしを検索できる
 
 ## コードレビュー & コラボレーション
 
@@ -615,6 +616,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [cmpr](https://github.com/inimino/cmpr) - 英語でプログラミング！LLM対応プログラミングフレームワーク
 - [Scopeglass](https://github.com/zackabrah/scopeglass) - コーディングエージェントが継承するAGENTS.mdチェーンを検査するローカルCLI。優先順位、行レベルの出所、トークン推定、壊れた参照・重複・競合のチェックを提供
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) - 1セットのAIコーディングルールを各ツールが読み込むルールファイル（AGENTS.md、CLAUDE.md、Cursorルール、Copilot instructionsなど全30形式）に変換するセルフホスト型のWebアプリとCLI。チームで共有できるブループリントにも対応
+- [cleandesk](https://github.com/muyaowang24/cleandesk) - 28種のコーディングエージェントがセッション開始時に読み込む内容をトークン推定付きで一覧化し、隠しUnicode文字・秘密情報の可能性・個人パスを検出して、1つの .agentignore を各エージェントの無視ファイルとパーミッションルールに同期するCLIおよびClaude Codeプラグイン。タスクに不要な材料をコンテキストから外す
 
 ### Copilot拡張・代替品
 - [copilot-proxy](https://github.com/jjleng/copilot-proxy) - あらゆるLLMモデルでGH Copilot拡張機能を動作させる
