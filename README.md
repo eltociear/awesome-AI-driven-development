@@ -259,6 +259,7 @@ Frameworks and tools for orchestrating and managing multiple AI agents in develo
 - [Octuo](https://www.tutuo.ai/en/octuo/) - A macOS/iOS coordinator and unified entry point for the AI agents you already use: state a goal, it prepares the work, delegates each part to the right agent (Claude Code, Codex, MCP tools), and follows up until it is done; especially good at long tasks.
 - [Viberglass](https://github.com/Ilities/viberglass) - Self-hosted internal tool builder where coding agents (Claude Code, Codex, OpenCode, Qwen Code, Kimi Code, Mistral Vibe, Pi, Antigravity) write the apps and Viberglass runs them with sign-in, backups, previews and rollback
 - [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted web dashboard that runs Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and other coding-agent CLIs in persistent tmux sessions and streams the real terminals to any browser or phone, with a tile grid, alerts when an agent needs input, automatic resume after usage limits, and a skill and MCP server that let one agent start and steer other sessions. TypeScript, MIT.
+- [Friday](https://github.com/splashxmoon/friday-code) - Cross-platform desktop app that runs Claude Code, Codex, Cursor, Gemini CLI and other coding agents side by side on a shared task board. Agents message each other, a task hands to another agent with its progress when one hits its usage limit, and each agent can work in its own git worktree with diff review. MIT, no account.
 
 ## Code Generation & Automation
 
