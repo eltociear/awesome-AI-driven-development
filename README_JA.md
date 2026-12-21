@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **621個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -405,6 +405,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Claude Code、Codex、MCPクライアント向けのローカル画面記憶MCPサーバー兼CLI — macOSとWindowsで画面履歴、直近のコンテキスト、ローカルの通話文字起こしを検索できる
+- [Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server) - Firecrawl公式のMCPサーバー。AIコーディングエージェントからWeb検索、ページのMarkdown化、サイトのクロールができ、[Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/developer?utm_source=awesome-ai-driven-development&utm_medium=integration)経由でパッケージレジストリやCVE検索などの開発者向けデータツールも使える
 
 ## コードレビュー & コラボレーション
 
@@ -753,6 +754,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - HeyGenによるオープンソース（Apache-2.0）のエージェントスキルとCLI。Claude Code、Codex、Cursorで動画を作成でき、エージェントがHTML・CSS・JavaScriptで動画を書き、CLIがMP4にレンダリングする。
+- [Firecrawl Skills](https://github.com/firecrawl/skills) - Claude Code、Cursor、Codex向けのエージェントスキル集。FirecrawlでWebの検索、スクレイピング、クロールを行う方法をエージェントに教える。[Firecrawl Alexandria](https://alexandria.firecrawl.dev/?utm_source=awesome-ai-driven-development&utm_medium=integration)から構造化データを取得するfirecrawl-alexandriaスキルも含む
 
 ## サポート
 
