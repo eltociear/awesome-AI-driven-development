@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **616 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **620 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -195,6 +195,7 @@ Frameworks and tools for orchestrating and managing multiple AI agents in develo
 - [AutoAgents](https://github.com/Link-AGI/AutoAgents) - Generate different roles for GPTs to form a collaborative entity for complex tasks
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Combines AutoGen and CrewAI or similar frameworks into a low-code solution for building and managing multi-agent LLM systems
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) - Manage multiple AI terminal agents like Claude Code, Aider, Codex, OpenCode, and Amp.
+- [AgentBox](https://github.com/madarco/agentbox) - Run Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac or in the cloud.
 - [vsync](https://github.com/nicepkg/vsync) - Sync Skills, MCP servers, Agents & Commands across Claude Code, Cursor, OpenCode, and Codex with automatic format conversion.
 - [Wasla](https://github.com/The-Untitled-Org/wasla) - TypeScript CLI that syncs agents, MCP configs, skills, commands, and more across Claude Code, Gemini CLI, Codex, OpenCode/OpenClaw, and GitHub Copilot workflows
 - [Claude-Flow v2.0.0 Alpha](https://github.com/ruvnet/claude-flow) - Built from the ground up with enterprise-grade architecture, advanced swarm intelligence, and seamless Claude Code integration.
@@ -286,7 +287,7 @@ Tools for generating code, automating development tasks, and creating project te
 - [Shadow Code](https://github.com/adifyr/shadow-code) - an AI coding technique that involves transforming human-written pseudocode to clean, accurate & production-ready code in the target language. (At least, that's what I've told the AI to do in the system prompt.)
 - [InsForge](https://github.com/InsForge/InsForge) - A backend development platform built for AI coding agents and AI code editors.
 - [AI Agent Automations](https://github.com/ChmaraX/ai-agent-automations) - Curated automation prompt library for Codex, Claude Code, Cursor, and OpenCode workflows across code maintenance, CI, security, research, and operations.
-- [a7S Builder](https://github.com/A7s-AI/a7s-builder) - Open-source (MIT) agent-native full-stack product starter for coding agents (Codex, Claude Code, Orca, Antigravity) that turns a natural-language specification into a Cloudflare Workers, D1, and R2 application built with TanStack Start, official `cf` CLI deployment, Stripe/Dodo/Waffo billing with an atomic credit ledger, 8-language i18n, and built-in analytics.
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) - Open-source (MIT) agent-native full-stack product starter for coding agents (Codex, Claude Code, Orca, Antigravity) that turns a natural-language specification into a Cloudflare Workers, D1, and R2 application built with TanStack Start, official `cf` CLI deployment, Stripe/Dodo/Waffo billing with an atomic credit ledger, 8-language i18n, and built-in analytics.
 
 ## Testing & Security
 
@@ -403,6 +404,7 @@ Model Context Protocol servers and integrations for enhanced AI capabilities.
 - [Scalekit](https://scalekit.com/) - Auth and tool-calling infrastructure for AI agents with delegated OAuth, secure token vault, and 3000+ connectors.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - The fastest and most efficient code intelligence engine for AI coding agents. Full-indexes an average repository in milliseconds, the Linux kernel (28M LOC, 75K files) in 3 minutes.
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - Local code-graph MCP server that indexes a repository once, then answers structural questions (file outline, symbol source, usages, call graph, change impact) from the index instead of re-reading files. 81 languages, with cross-language framework edges; ships a desktop app.
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
 
 ## Code Review & Collaboration
 
@@ -614,6 +616,7 @@ Specialized AI tools for specific development domains and tasks.
 - [cmpr](https://github.com/inimino/cmpr) - Program in English! LLM-enabled programming framework
 - [Scopeglass](https://github.com/zackabrah/scopeglass) - Local CLI that inspects the AGENTS.md chain a coding agent inherits: precedence, line-level provenance, token estimates, and checks for broken references, duplicates, and conflicts
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) - Self-hosted web app and CLI that turn one set of AI coding rules into the rule file each coding tool reads (AGENTS.md, CLAUDE.md, Cursor rules, Copilot instructions, 30 formats in all), with blueprints a team can share
+- [cleandesk](https://github.com/muyaowang24/cleandesk) - CLI and Claude Code plugin that lists what 28 coding agents load at session start with token estimates, flags hidden Unicode, likely secrets and personal paths in those files, and syncs one .agentignore to each agent's ignore files and permission rules, so material a task does not need stays out of context
 
 ### Copilot Extensions & Alternatives
 - [copilot-proxy](https://github.com/jjleng/copilot-proxy) - Make GH Copilot extension work with any LLM models
@@ -749,6 +752,7 @@ Reusable skill packages, collections, and tools for enhancing AI coding agents w
 - [fable-mode](https://github.com/mrtooher/fable-mode) - A Claude skill that activates Fable-style agentic behavior: explicit multi-stage planning, sub-agent delegation, and self-verification.
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Free CLI and agent skill that lets Claude Code, Codex or Gemini CLI read and edit the file open in Figma Desktop over a local WebSocket. Source-available (PolyForm Shield).
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source (Apache-2.0) agent skills and CLI from HeyGen for making videos with Claude Code, Codex or Cursor: the agent writes the video as HTML, CSS and JavaScript, and the CLI renders it to MP4.
 
 ## Support
 
