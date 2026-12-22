@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **622個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -332,6 +332,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) - コーディングエージェントの実行をハーネスより下のレイヤーで記録し、オフラインでバイト単位に再現、または任意のチェックポイントから別のモデルへ分岐させるツール
 - [VibeFix](https://vibe-fixer.com/) - 公開済みのWebアプリを最初の顧客のようにスマホとPCで実際に使ってテストし、壊れている箇所を報告するAIエージェント。AIビルダーに貼り付ける修正プロンプトを提示し、修正後に本番アプリを再テストする。リモートMCPサーバー（https://vibe-fixer.com/mcp）としても利用可能
 - [Keybrum](https://keybrum.com) - Lovable、Bolt、Cursor、Replit、v0、Claude Codeで作られた公開済みアプリ向けの自動ペネトレーションテスト。未ログイン、新規ユーザー、さらに別ユーザーとしてデプロイ済みアプリを攻撃し、各修正をコーディングエージェント向けに記述する。
+- [Byheart](https://github.com/pzzaworks/byheart) - コーディングエージェントが調べて書いたコードと記憶で書いたコードを見分け、記憶で書いたimportをインストール済みのパッケージと照合するRust製CLI。
 
 ## MCPサーバー & 統合
 
@@ -579,6 +580,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [skillreaper](https://github.com/thousandflowers/skillreaper) - AIコーディングエージェントのセッション記録（Claude Code、Codexなど）を解析し、コンテキストに読み込まれるものの一度も発火しないスキル・MCPサーバー・エージェントを検出する100%ローカルのCLI。無駄になったトークン/コストを定量化し、不要なものを可逆的に削除できる。単一のGoバイナリで、テレメトリは一切なし
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - コードベースをインデックス化し、コンパクトで関連性の高いスニペットを返してコーディングエージェントのコンテキスト使用量を削減するAST/tree-sitterコード検索エンジン兼MCPサーバー
 - [Pheebs](https://github.com/Eversynced/pheebs) - Eversynced製のClaude Code向けオープンソース・ローカルファーストなテレメトリ。フック経由でセッションの構造（ツール使用、サブエージェント、コンテキスト圧縮、テスト実行、コミット）を記録し、コードやプロンプト本文は収集しない。インサイトレポートをターミナルに表示
+- [Trodden](https://github.com/pzzaworks/trodden) - コーディングエージェントのセッションログを読み、探しても見つからなかったファイルを特定し、次のセッションのために本当のファイルへの案内を書くRust製CLI。
 
 ## ドメイン固有ツール
 
@@ -617,6 +619,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [Scopeglass](https://github.com/zackabrah/scopeglass) - コーディングエージェントが継承するAGENTS.mdチェーンを検査するローカルCLI。優先順位、行レベルの出所、トークン推定、壊れた参照・重複・競合のチェックを提供
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) - 1セットのAIコーディングルールを各ツールが読み込むルールファイル（AGENTS.md、CLAUDE.md、Cursorルール、Copilot instructionsなど全30形式）に変換するセルフホスト型のWebアプリとCLI。チームで共有できるブループリントにも対応
 - [cleandesk](https://github.com/muyaowang24/cleandesk) - 28種のコーディングエージェントがセッション開始時に読み込む内容をトークン推定付きで一覧化し、隠しUnicode文字・秘密情報の可能性・個人パスを検出して、1つの .agentignore を各エージェントの無視ファイルとパーミッションルールに同期するCLIおよびClaude Codeプラグイン。タスクに不要な材料をコンテキストから外す
+- [Unsaid](https://github.com/pzzaworks/unsaid) - 1つのプロンプトを複数のコーディングエージェントに、または同じエージェントに複数回渡し、プロンプトが決めていなかった点を一覧にするRust製CLI。
 
 ### Copilot拡張・代替品
 - [copilot-proxy](https://github.com/jjleng/copilot-proxy) - あらゆるLLMモデルでGH Copilot拡張機能を動作させる
