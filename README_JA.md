@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **620個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -617,6 +617,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [Scopeglass](https://github.com/zackabrah/scopeglass) - コーディングエージェントが継承するAGENTS.mdチェーンを検査するローカルCLI。優先順位、行レベルの出所、トークン推定、壊れた参照・重複・競合のチェックを提供
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) - 1セットのAIコーディングルールを各ツールが読み込むルールファイル（AGENTS.md、CLAUDE.md、Cursorルール、Copilot instructionsなど全30形式）に変換するセルフホスト型のWebアプリとCLI。チームで共有できるブループリントにも対応
 - [cleandesk](https://github.com/muyaowang24/cleandesk) - 28種のコーディングエージェントがセッション開始時に読み込む内容をトークン推定付きで一覧化し、隠しUnicode文字・秘密情報の可能性・個人パスを検出して、1つの .agentignore を各エージェントの無視ファイルとパーミッションルールに同期するCLIおよびClaude Codeプラグイン。タスクに不要な材料をコンテキストから外す
+- [Mirabase](https://github.com/mirabase/mirabase) - Claude Code、Codex、CursorなどのコーディングエージェントがMCP経由で共有するオープンソースのコンテキストシステム。バージョン管理されたファイル、検索、出典のバージョンを示す長期メモリを備え、タスクごとに出典付きのコンテキストパックをトークン予算内で返す。Dockerでのセルフホストとホスト型サービスに対応
 
 ### Copilot拡張・代替品
 - [copilot-proxy](https://github.com/jjleng/copilot-proxy) - あらゆるLLMモデルでGH Copilot拡張機能を動作させる
