@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **619 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **620 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -449,6 +449,7 @@ Tools for project management, documentation, and knowledge organization in AI-dr
 - [claude-mem](https://github.com/thedotmack/claude-mem) - A Claude Code plugin that automatically captures everything Claude does during your coding sessions, compresses it with AI (using Claude's agent-sdk), and injects relevant context back into future sessions.
 - [SDD (Session-Driven Development)](https://github.com/ankushdixit/sdd) - Session-Driven Development for Claude Code - Maintain perfect context across multiple AI coding sessions.
 - [bd - Beads Issue Tracker 🔗](https://github.com/steveyegge/beads) - a lightweight memory system for coding agents, using a graph-based issue tracker.
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Cloud memory layer shared across AI Agents such as Claude Code, Codex and Cursor, so decisions and lessons saved in one Agent can be recalled in another.
 - [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) - The AI Development Dashboard & Workflow Automation Platform for Spec-Driven Development.
 - [fspec](https://github.com/sengac/fspec) - a complete spec-driven system that shepherds AI through professional Gherkin scenarios, auto-generates tests from Given/When/Then criteria, enforces TDD discipline, and links every line of code back to the business rule it implements.
 - [SHOTGUN](https://github.com/shotgun-sh/shotgun) - Spec Driven Development 🤠 Write codebase-aware specs for AI coding agents so they don't derail.
