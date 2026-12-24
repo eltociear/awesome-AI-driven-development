@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **616個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **620個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -195,6 +195,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [AutoAgents](https://github.com/Link-AGI/AutoAgents) - 複雑なタスクに対して協調エンティティを形成するためのGPT向け異なる役割を生成
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - AutoGenとCrewAIなどを組み合わせたマルチエージェントLLMシステムの構築・管理向けローコードソリューション
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) - Claude Code、Aider、Codex、OpenCode、Ampなど複数のAIターミナルエージェントを管理
+- [AgentBox](https://github.com/madarco/agentbox) - Claude Code、Codex などのエージェントを、あなたのスキル・メモリ・サブスクリプションを持つ隔離されたボックスで並列実行。Mac 上でもクラウドでも動作。
 - [vsync](https://github.com/nicepkg/vsync) - Claude Code、Cursor、OpenCode、Codex間でスキル、MCPサーバー、エージェント、コマンドを自動フォーマット変換で同期
 - [Wasla](https://github.com/The-Untitled-Org/wasla) - Claude Code、Gemini CLI、Codex、OpenCode/OpenClaw、GitHub Copilotワークフロー間でエージェント、MCP設定、スキル、コマンドなどを同期するTypeScript CLI
 - [Claude-Flow v2.0.0 Alpha](https://github.com/ruvnet/claude-flow) - エンタープライズグレードアーキテクチャ、高度スウォーム知能、Claude Codeシームレス統合でゼロから構築
@@ -403,6 +404,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [Scalekit](https://scalekit.com/) - 委任OAuth、セキュアトークンボールト、3000以上のコネクタを備えたAIエージェント向けの認証・ツール呼び出しインフラ
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Claude Code、Codex、MCPクライアント向けのローカル画面記憶MCPサーバー兼CLI — macOSとWindowsで画面履歴、直近のコンテキスト、ローカルの通話文字起こしを検索できる
 
 ## コードレビュー & コラボレーション
 
@@ -614,6 +616,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [cmpr](https://github.com/inimino/cmpr) - 英語でプログラミング！LLM対応プログラミングフレームワーク
 - [Scopeglass](https://github.com/zackabrah/scopeglass) - コーディングエージェントが継承するAGENTS.mdチェーンを検査するローカルCLI。優先順位、行レベルの出所、トークン推定、壊れた参照・重複・競合のチェックを提供
 - [LynxPrompt](https://github.com/GeiserX/LynxPrompt) - 1セットのAIコーディングルールを各ツールが読み込むルールファイル（AGENTS.md、CLAUDE.md、Cursorルール、Copilot instructionsなど全30形式）に変換するセルフホスト型のWebアプリとCLI。チームで共有できるブループリントにも対応
+- [cleandesk](https://github.com/muyaowang24/cleandesk) - 28種のコーディングエージェントがセッション開始時に読み込む内容をトークン推定付きで一覧化し、隠しUnicode文字・秘密情報の可能性・個人パスを検出して、1つの .agentignore を各エージェントの無視ファイルとパーミッションルールに同期するCLIおよびClaude Codeプラグイン。タスクに不要な材料をコンテキストから外す
 
 ### Copilot拡張・代替品
 - [copilot-proxy](https://github.com/jjleng/copilot-proxy) - あらゆるLLMモデルでGH Copilot拡張機能を動作させる
@@ -749,6 +752,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [fable-mode](https://github.com/mrtooher/fable-mode) - Fableスタイルのエージェント的振る舞い（明示的な多段階プランニング、サブエージェントへの委譲、自己検証）を有効化するClaudeスキル
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
+- [HyperFrames](https://github.com/heygen-com/hyperframes) - HeyGenによるオープンソース（Apache-2.0）のエージェントスキルとCLI。Claude Code、Codex、Cursorで動画を作成でき、エージェントがHTML・CSS・JavaScriptで動画を書き、CLIがMP4にレンダリングする。
 - [last30days](https://github.com/mvanhorn/last30days-skill) - Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub、Webから直近30日間の情報をリサーチし、エンゲージメント（upvote、いいね、予測市場の取引額）で順位付けして、出典付きのブリーフを1本作成するエージェントスキルおよびローカルMCPサーバー。Claude Code、Codex、Cursor、Gemini CLIなどのAgent Skills対応ホストで動作。MIT
 
 ## サポート
