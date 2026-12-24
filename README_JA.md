@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **620個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -450,6 +450,7 @@ AI駆動開発におけるプロジェクト管理、ドキュメント、ナレ
 - [claude-mem](https://github.com/thedotmack/claude-mem) - Claude Codeのプラグインで、コーディングセッション中にClaudeが行うすべてをキャプチャし、AI（Claudeのagent-sdkを使用）で圧縮し、将来のセッションに関連するコンテキストを注入
 - [SDD (Session-Driven Development)](https://github.com/ankushdixit/sdd) - Claude Code向けセッション駆動開発 - 複数のAIコーディングセッション間で完璧なコンテキストを維持
 - [bd - Beads Issue Tracker 🔗](https://github.com/steveyegge/beads) - グラフベースの課題トラッカーを使用したコーディングエージェント向けの軽量メモリシステム
+- [Memory Cloud](https://github.com/DomiAi2026/memory-cloud) - Claude Code、Codex、Cursor などの AI Agent 間で共有できるクラウドメモリレイヤー。ある Agent で保存した決定や教訓を、別の Agent で呼び出せる。
 - [Spec Kitty](https://github.com/Priivacy-ai/spec-kitty) - 仕様駆動開発のためのAI開発ダッシュボード＆ワークフロー自動化プラットフォーム
 - [fspec](https://github.com/sengac/fspec) - Given/When/Then基準からテストを自動生成し、TDD規律を強制し、すべてのコード行をそれが実装するビジネスルールに結びつける、プロフェッショナルなGherkinシナリオを通じてAIを導く完全な仕様駆動システム
 - [SHOTGUN](https://github.com/shotgun-sh/shotgun) - 仕様駆動開発 🤠 AIコーディングエージェントが脱線しないように、コードベースを意識した仕様を記述
