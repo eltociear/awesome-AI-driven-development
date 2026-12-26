@@ -735,7 +735,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [Project Scaffolding Skill for Claude Code](https://github.com/hmohamed01/Claude-Code-Scaffolding-Skill) - CursorやVS Codeなどのエディタにスキャフォールディングを追加し、新規プロジェクトを作成するスキル
 - [claude-skills-cli](https://github.com/spences10/claude-skills-cli) - 段階的開示検証機能を備えたClaude Agent Skillsを作成するためのCLI。人間がスキルの作成を依頼した際にClaude Codeが使用するために構築
 - [Claude Skills](https://github.com/Microck/ordinary-claude-skills) - 公式およびコミュニティ構築のclaude skillsを集めた大規模ローカルリポジトリ、カテゴリ別に整理
-- [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) - AntigravityとClaude Codeの両方に対応した62の高性能スキルの厳選されたコレクション。AnthropicとVercel Labsの公式スキルを含む
+- [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) - Claude Code と Antigravity 向けのエージェントスキル集。[Superpowers と個別スキルの使い分け](https://aaskills.tech/topics/superpowers-antigravity/)も解説。
 - [Subtask](https://github.com/zippoxer/subtask) - Claude Codeにタスク作成、サブエージェントの生成、進捗追跡、レビューと変更リクエスト機能を追加するスキルとCLI
 - [Solid Skills](https://github.com/ramziddin/solid-skills) - SOLID原則、TDD、クリーンアーキテクチャを通じてシニアエンジニア品質のコードを書くためのAIエージェントスキル
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - 複数のプラットフォームとフレームワークにわたるプロフェッショナルなUI/UX構築のためのデザインインテリジェンスを提供するAIスキル
