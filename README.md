@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **619 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **620 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -752,6 +752,7 @@ Reusable skill packages, collections, and tools for enhancing AI coding agents w
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Free CLI and agent skill that lets Claude Code, Codex or Gemini CLI read and edit the file open in Figma Desktop over a local WebSocket. Source-available (PolyForm Shield).
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source (Apache-2.0) agent skills and CLI from HeyGen for making videos with Claude Code, Codex or Cursor: the agent writes the video as HTML, CSS and JavaScript, and the CLI renders it to MP4.
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) - Agent skill and CLI for small walking robots with hobby servos: the agent writes the robot model as MJCF or URDF, and the CLI searches for a gait in MuJoCo and generates the program for an Arduino, ESP32 or Raspberry Pi Pico. Simulation only; nobody has built one of the robots yet.
 
 ## Support
 
