@@ -734,7 +734,7 @@ Reusable skill packages, collections, and tools for enhancing AI coding agents w
 - [Project Scaffolding Skill for Claude Code](https://github.com/hmohamed01/Claude-Code-Scaffolding-Skill) - A skill that adds scaffolding to IDE's such as cursor and VS code to create new projects.
 - [claude-skills-cli](https://github.com/spences10/claude-skills-cli) - CLI for creating Claude Agent Skills with progressive disclosure validation. Built for Claude Code to use when humans ask it to create skills.
 - [Claude Skills](https://github.com/Microck/ordinary-claude-skills) - a massive local repository of official and community-built claude skills, organized by category.
-- [Antigravity Awesome Skills](https://github.com/sickn33/antigravity-awesome-skills) - A curated, battle-tested collection of 62 high-performance skills compatible with both Antigravity and Claude Code, including official skills from Anthropic and Vercel Labs.
+- [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) - Agent skills for Claude Code and Antigravity, with a guide to [choosing between Superpowers and individual skills](https://aaskills.tech/topics/superpowers-antigravity/).
 - [Subtask](https://github.com/zippoxer/subtask) - Subtask gives Claude Code a Skill and CLI to create tasks, spawn subagents, track progress, review and request changes
 - [Solid Skills](https://github.com/ramziddin/solid-skills) - AI agent skill for writing senior-engineer quality code through SOLID principles, TDD, and clean architecture
 - [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms and frameworks.
