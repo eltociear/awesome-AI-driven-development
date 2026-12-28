@@ -404,7 +404,7 @@ Model Context Protocol servers and integrations for enhanced AI capabilities.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - The fastest and most efficient code intelligence engine for AI coding agents. Full-indexes an average repository in milliseconds, the Linux kernel (28M LOC, 75K files) in 3 minutes.
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - Local code-graph MCP server that indexes a repository once, then answers structural questions (file outline, symbol source, usages, call graph, change impact) from the index instead of re-reading files. 81 languages, with cross-language framework edges; ships a desktop app.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
-- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Desktop SSH and SFTP client with a built-in MCP server. A coding agent such as Claude Code can use the servers saved in the app, at a per-server access level, without seeing their passwords or keys.
+- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Desktop SSH and SFTP client with a built-in MCP server. A coding agent such as Claude Code can use the servers saved in the app, at a per-server access level.
 
 ## Code Review & Collaboration
 
