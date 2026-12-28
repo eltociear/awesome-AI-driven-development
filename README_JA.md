@@ -405,7 +405,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - AIコーディングエージェント向けの最速かつ最も効率的なコードインテリジェンスエンジン。平均的なリポジトリをミリ秒で、Linuxカーネル（2800万行、7万5千ファイル）を3分で完全インデックス化する。
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - リポジトリを一度インデックス化し、ファイルの再読み込みではなくインデックスから構造的な問い合わせ（ファイルのアウトライン、シンボルの定義、参照箇所、コールグラフ、変更影響）に回答するローカルのコードグラフMCPサーバー。81言語に対応し、フレームワークをまたぐ参照関係も解決する。デスクトップアプリも同梱。
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Claude Code、Codex、MCPクライアント向けのローカル画面記憶MCPサーバー兼CLI — macOSとWindowsで画面履歴、直近のコンテキスト、ローカルの通話文字起こしを検索できる
-- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Windows、Linux、macOS（Apple silicon）向けのデスクトップSSH/SFTPクライアント。MCPサーバーを内蔵しており、コーディングエージェントは、パスワードや鍵を見ることなく、アプリに保存したサーバーをサーバーごとのアクセスレベルで利用できる。
+- [ShellLeap](https://github.com/shareefsakk2/shellleap) - Windows、Linux、macOS（Apple silicon）向けのデスクトップSSH/SFTPクライアント。MCPサーバーを内蔵しており、コーディングエージェントは、アプリに保存したサーバーをサーバーごとのアクセスレベルで利用できる。
 
 ## コードレビュー & コラボレーション
 
