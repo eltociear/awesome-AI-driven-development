@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **619個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
+AI駆動開発のためのツール、フレームワーク、リソースの厳選されたリスト。現在 **620個のツール** を掲載し、AIによる開発ワークフローを強化します。[AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/)からインスピレーションを得ています.
 
 ## 目次
 
@@ -459,6 +459,7 @@ AI駆動開発におけるプロジェクト管理、ドキュメント、ナレ
 - [Claude Code Plan Export](https://github.com/kenryu42/claude-code-plan-export) - プランニング完了時にClaude Codeのプランをプロジェクトルートに自動保存
 - [Mantra](https://mantra.gonewx.com) - AIコーディングセッション向けタイムトラベルデバッガー。Claude Code、Cursor、Windsurf、Copilotのセッションをナビゲート可能なタイムラインとしてブランチ、スナップショット、復元
 - [Vibe Kanban](https://github.com/BloopAI/vibe-kanban) - AI搭載カンバンボードでClaude Code、Gemini CLI、Codex、Ampなどのコーディングエージェントから10倍の成果を引き出す
+- [Kanban Code](https://github.com/langwatch/kanban-code) - Claude Codeのセッションをカンバンボードのカードとして表示し、それぞれをgit worktree、ターミナル、プルリクエストに紐付けるmacOS・Windows向けデスクトップアプリ
 - [Planning with Files](https://github.com/OthmanAdi/planning-with-files) - プランニング、進捗追跡、ナレッジストレージ用の永続的なmarkdownファイルを使用するようワークフローを変革するClaude Codeスキル — Manusを数十億ドル企業にした手法
 - [Poirot](https://github.com/LeonardoCardoso/Poirot) - Claude Codeのセッションを閲覧し、差分を調査し、コマンドを再実行するためのmacOSアプリ。
 - [AI-AfterImage](https://github.com/DragonShadows1978/AI-AfterImage) - AIコーディングエージェント向けのエピソディックメモリ。書かれたコードの残像がセッション間で持続
