@@ -754,6 +754,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - HeyGenによるオープンソース（Apache-2.0）のエージェントスキルとCLI。Claude Code、Codex、Cursorで動画を作成でき、エージェントがHTML・CSS・JavaScriptで動画を書き、CLIがMP4にレンダリングする。
+- [last30days](https://github.com/mvanhorn/last30days-skill) - Reddit、X、YouTube、TikTok、Hacker News、Polymarket、GitHub、Webから直近30日間の情報をリサーチし、エンゲージメント（upvote、いいね、予測市場の取引額）で順位付けして、出典付きのブリーフを1本作成するエージェントスキルおよびローカルMCPサーバー。Claude Code、Codex、Cursor、Gemini CLIなどのAgent Skills対応ホストで動作。MIT
 
 ## サポート
 

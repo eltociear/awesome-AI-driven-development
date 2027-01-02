@@ -753,6 +753,7 @@ Reusable skill packages, collections, and tools for enhancing AI coding agents w
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Free CLI and agent skill that lets Claude Code, Codex or Gemini CLI read and edit the file open in Figma Desktop over a local WebSocket. Source-available (PolyForm Shield).
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - Open-source (Apache-2.0) agent skills and CLI from HeyGen for making videos with Claude Code, Codex or Cursor: the agent writes the video as HTML, CSS and JavaScript, and the CLI renders it to MP4.
+- [last30days](https://github.com/mvanhorn/last30days-skill) - Agent skill and local MCP server that researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranks results by engagement, and writes one cited brief. Works in Claude Code, Codex, Cursor, Gemini CLI, and other Agent Skills hosts. MIT.
 
 ## Support
 
