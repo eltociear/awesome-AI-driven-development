@@ -288,6 +288,7 @@ AI駆動開発のためのツール、フレームワーク、リソースの厳
 - [Shadow Code](https://github.com/adifyr/shadow-code) - 人間が書いた擬似コードをターゲット言語のクリーンで正確な本番対応コードに変換するAIコーディング技術（少なくとも、それがシステムプロンプトでAIに指示した内容）
 - [InsForge](https://github.com/InsForge/InsForge) - AIコーディングエージェントとAIコードエディタ向けに構築されたバックエンド開発プラットフォーム
 - [AI Agent Automations](https://github.com/ChmaraX/ai-agent-automations) - コード保守、CI、セキュリティ、調査、運用にまたがるCodex、Claude Code、Cursor、OpenCode向けワークフロー用の厳選された自動化プロンプト集
+- [A7s Builder](https://github.com/A7s-AI/a7s-builder) - コーディングエージェント（Codex、Claude Code、Orca、Antigravity）向けのMITライセンス・オープンソースなエージェントネイティブ・フルスタック製品スターター。自然言語の仕様からTanStack StartとCloudflare Workers / D1 / R2ベースのアプリを構築し、公式`cf` CLIによるデプロイ、アトミックなクレジット台帳を備えたStripe / Dodo / Waffo課金、8言語対応、内蔵アナリティクスを提供する
 
 ## テスト & セキュリティ
 
