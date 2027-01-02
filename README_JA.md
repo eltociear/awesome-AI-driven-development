@@ -754,6 +754,7 @@ AIコーディングエージェントに専門的な機能を付与するため
 - [Ponytail](https://github.com/DietrichGebert/ponytail) - AIエージェントを部屋で一番怠惰なシニア開発者のように考えさせる。最良のコードとは、書かずに済んだコードである。
 - [DESIGN:OS Bridge](https://github.com/jangtrinh/design-os-figma-plugin) - Claude Code、Codex、Gemini CLIからFigma Desktopで開いているファイルをローカルWebSocket経由で読み取り・編集できる無料のCLIとエージェントスキル。ソースアベイラブル（PolyForm Shield）。
 - [HyperFrames](https://github.com/heygen-com/hyperframes) - HeyGenによるオープンソース（Apache-2.0）のエージェントスキルとCLI。Claude Code、Codex、Cursorで動画を作成でき、エージェントがHTML・CSS・JavaScriptで動画を書き、CLIがMP4にレンダリングする。
+- [swarm-it](https://github.com/B1lli/swarm-it) - 依存関係ゼロのMITライセンスPython 3.9+標準ライブラリ製エージェントスキルおよびCLI。Codex CLI、Claude Code、Gemini CLIの並列タスクをCPU/RAM/ディスク安全下限、書き込み範囲チェック、429バックオフ、30分/50分プロンプトキャッシュペース制御付きでスケジューリングする。
 
 ## サポート
 
