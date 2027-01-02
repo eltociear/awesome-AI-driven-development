@@ -426,6 +426,7 @@ AI機能強化のためのModel Context Protocolサーバーと統合。
 - [gh-dash - GitHub PR Dashboard for Claude Code](https://github.com/jakozloski/claude-code-gh-dash) - GitHub PRステータス、CI/CDチェック、マージ可能性をターミナルで直接表示するClaude Codeプラグイン
 - [prpack](https://github.com/Lucas2944/prpack) - プルリクエスト（差分＋コミット＋変更後の全ファイル内容）をLLMコードレビューに最適化された1つのMarkdownファイルにパックするCLI。MITライセンス
 - [prpack-action](https://github.com/Lucas2944/prpack-action) - すべてのPRでprpackを実行し、パックされたMarkdownをアーティファクトとしてアップロードし、サマリーコメントを投稿するGitHub Action
+- [Gitika](https://github.com/pantafive/gitika) - 作業中のGitHubプルリクエストにレビュー、コメント、チェックの失敗があるとClaude CodeとCodexを再開させ、対応が必要なGitHubとGitLabの通知を表示するmacOSメニューバーアプリ。MIT
 
 ## プロジェクト & ナレッジ管理
 
