@@ -8,7 +8,7 @@
 
 <a href="https://github.com/sindresorhus/awesome"><img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome" height="18"></a>
 
-A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **620 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
+A curated list of awesome AI-Driven development tools, frameworks, and resources. Currently featuring **621 tools** to enhance your AI-powered development workflow. Inspired by [AI駆動開発(AI-Driven Development)](https://www.ai-driven.dev/).
 
 ## Contents
 
@@ -120,6 +120,7 @@ AI coding assistants and agents that work directly in your terminal or command l
 - [Borg](https://github.com/adelphidata/borg) - Security-first personal AI assistant and coding agent in Rust with a terminal UI, read-only Plan mode, goal loops gated on your checks, git worktrees, long-term memory, and a self-healing daemon
 - [Mel](https://openmel.dev) - Multi-agent, multi-model agentic terminal for Mac, Windows, Linux and VS Code, with configurable approvals for commands and file edits
 
+- [superblood](https://github.com/yanstd888/superblood) - Pre-alpha terminal coding agent harness in Blood with quota-aware routing, explained 429 fallback, per-task scope-lock, secret redaction, and Telegram supervision
 ## IDE Extensions
 
 Plugins and extensions for popular IDEs and text editors.
