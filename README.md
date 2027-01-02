@@ -404,6 +404,7 @@ Model Context Protocol servers and integrations for enhanced AI capabilities.
 - [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - The fastest and most efficient code intelligence engine for AI coding agents. Full-indexes an average repository in milliseconds, the Linux kernel (28M LOC, 75K files) in 3 minutes.
 - [trace-mcp](https://github.com/nikolai-vysotskyi/trace-mcp) - Local code-graph MCP server that indexes a repository once, then answers structural questions (file outline, symbol source, usages, call graph, change impact) from the index instead of re-reading files. 81 languages, with cross-language framework edges; ships a desktop app.
 - [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - Local photographic memory MCP server and CLI for Claude Code, Codex, and MCP clients — search screen history, recent context, and local call transcripts on macOS and Windows.
+- [ChronoVM](https://github.com/apenugon/chronovm) - Bare-metal Linux 6.12 KVM microVM sandbox and Streamable HTTP MCP server (`https://chronovm.com/mcp`) for AI coding agent swarms — ~1.5–2.75 ms Merkle CoW state forking, host-side 3-way workspace merges (~50 ms), Tier-0 Wasm isolates (<0.5 ms), live zero-reboot CPU/RAM scaling, and `$0/hr` idle freeze. Free `$5` starter credit via GitHub OAuth.
 
 ## Code Review & Collaboration
 
