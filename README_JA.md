@@ -600,6 +600,7 @@ AI支援開発ワークフローを管理するツール、フレームワーク
 - [K8sWhisperer-](https://github.com/ARAldhafeeri/K8sWhisperer-) - ログのクエリと自然言語での読み取りを可能にするAI搭載Kubernetes Operator
 - [Arconia Framework](https://github.com/arconia-io/arconia) - 開発者体験とクラウドネイティブアーキテクチャに重点を置き、JavaとSpring Bootを使用したモダンエンタープライズアプリケーション構築向けフレームワーク
 - [CompliancePilot](https://github.com/prajapatimehul/comp-agent) - ProwlerとClaude Codeで動くクラウドコンプライアンス自動化。AWSインフラをスキャンし、コンプライアンスの欠落を発見し、AI支援で修正
+- [Zipline](https://zipline.fast/docs/for-agents) - GitHub Actions用のホスト型Linuxランナー。コーディングエージェントがCLIから、失敗したCI実行の一覧表示、ジョブログの検索、失敗したジョブの再実行、結果の待機を行える。すべてのコマンドがJSON出力に対応
 
 ### 言語固有
 - [coders](https://github.com/0xKoda/coders) - rustのAIコーディングアシスタント
